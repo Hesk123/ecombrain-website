@@ -11,6 +11,10 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ecombrain.io"),
+  icons: {
+    icon: "/icon.png",
+    apple: "/apple-icon.png",
+  },
   title: {
     default: "EcomBrain - E-commerce Analytics & Profit Dashboard",
     template: "%s | EcomBrain",
